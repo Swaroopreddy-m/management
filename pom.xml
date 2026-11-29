@@ -9,11 +9,11 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.third.springboot</groupId>
-	<artifactId>employee</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
-	<packaging>jar</packaging>
-	<name>employee-management</name>
-	<description>Employee Management System is a full-stack web application designed to manage employee records efficiently. The system supports CRUD operations, role-based access control, and secure authentication.</description>
+	<artifactId>management</artifactId>
+	<version>4.0</version>
+	<packaging>war</packaging>
+	<name>management</name>
+	<description>Management System is a full-stack web application designed to manage employee records efficiently. The system supports CRUD operations, role-based access control, and secure authentication.</description>
 	<url/>
 	<licenses>
 		<license/>

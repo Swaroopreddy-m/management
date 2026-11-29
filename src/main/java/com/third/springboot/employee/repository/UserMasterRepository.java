@@ -12,4 +12,6 @@ public interface UserMasterRepository extends JpaRepository<UserMaster, String> 
 
     // Optional: find by userName
     UserMaster findByUserName(String userName);
+    
+    UserMaster findByCustomerId(String customerId);
 }
